@@ -2,16 +2,16 @@
 
 **AI-driven adverse event signal screening from PubMed literature: metformin and lactic acidosis.** This is a small, reproducible academic screening pipeline. It is not a validated clinical decision tool and literature co-occurrence is not evidence of causation.
 
-**Live dashboard:** [metformin-safety-literature.streamlit.app](https://metformin-safety-literature.streamlit.app/)
+**Live dashboard:** [ai-pharma-mini-projectgit.streamlit.app](https://ai-pharma-mini-projectgit.streamlit.app/)
 
 ## Setup
 
-Python 3.10 or newer is recommended.
+Python 3.10 or 3.11 is recommended for rebuilding the NLP pipeline. Streamlit Community Cloud only installs the dashboard dependencies in `requirements.txt` and serves the committed CSV outputs.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate       # Windows: .venv\Scripts\activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-pipeline.txt
 ```
 
 Set an email address for NCBI Entrez before downloading records (NCBI asks users to identify themselves). Optional `NCBI_API_KEY` can be set if you have one.
